@@ -6,7 +6,7 @@
 ![IDE](https://img.shields.io/badge/IDE-VS%20Code-blueviolet?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Status](https://img.shields.io/badge/IBM%20Courses-4%20%26%205-success?style=for-the-badge&logo=coursera)
 
-*Central laboratory repository containing hands-on code, data parsing exercises, API integrations, web scrapers, and the end-to-end Python capstone project for IBM Courses.*
+Central laboratory repository containing hands-on code, data parsing exercises, API integrations and web scrapers. 
 
 </div>
 
@@ -30,14 +30,14 @@
 Click any course module accordion below to inspect module goals and subfolders:
 
 <details>
-<summary><b> python_basics</b></summary>
+<summary><b> python basics</b></summary>
 <br>
 
 * **Focus:** Fundamental syntax, string sanitation, and method chaining (`.strip().lower().replace()`).
 </details>
 
 <details>
-<summary><b> data_structures</b></summary>
+<summary><b> data structures</b></summary>
 
 <br>
 
@@ -45,7 +45,7 @@ Click any course module accordion below to inspect module goals and subfolders:
 </details>
 
 <details>
-<summary><b> programming_fundamentals</b></summary>
+<summary><b> programming fundamentals</b></summary>
 
 <br>
 
@@ -53,7 +53,7 @@ Click any course module accordion below to inspect module goals and subfolders:
 </details>
 
 <details>
-<summary><b> working_with_data</b></summary>
+<summary><b> working with data</b></summary>
 
 <br>
 
@@ -61,7 +61,7 @@ Click any course module accordion below to inspect module goals and subfolders:
 </details>
 
 <details>
-<summary><b> apis_and_web_scraping</b></summary>
+<summary><b> APIs and web scraping</b></summary>
 
 <br>
 
