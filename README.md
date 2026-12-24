@@ -53,23 +53,26 @@ Click any course module accordion below to inspect module goals and subfolders:
 </details>
 
 <details>
-<summary><b> working with data</b></summary>
+<summary><b>working with data</b></summary>
 
 <br>
 
 * **Focus:** Reading/writing CSV and JSON files, tabular data manipulation with **Pandas**, and numerical matrix calculations with **NumPy**.
+
 </details>
 
 <details>
-<summary><b> APIs and web scraping</b></summary>
+<summary><b>APIs and web scraping</b></summary>
 
 <br>
 
+* **Focus:** Working with APIs, HTTP requests, data extraction, and web scraping using Python libraries such as **Requests** and **BeautifulSoup4**.
 
+</details>
 
 ---
 
-##  Tech Stack & Local Setup
+## Tech Stack & Local Setup
 
 * **Language:** Python 3.13+
 * **Environment:** Visual Studio Code (VS Code) with native Jupyter Kernel
@@ -77,8 +80,8 @@ Click any course module accordion below to inspect module goals and subfolders:
 
 ---
 
-##  Author
+## Author
 
 **Hasnain Nazir Maan**  
 *Aspiring Data Scientist*  
-*  **GitHub:** [@hasnainmaan-code](https://github.com/hasnainmaan-code)
+* **GitHub:** [@hasnainmaan-code](https://github.com/hasnainmaan-code)
