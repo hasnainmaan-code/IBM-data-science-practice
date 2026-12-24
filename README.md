@@ -1,4 +1,4 @@
-# 🐍 IBM Data Science: Python Core & Applied Project Hub
+#  IBM Data Science: Python Core & Applied Project Hub
 
 <div align="center">
 
@@ -12,33 +12,32 @@
 
 ---
 
-## 📌 Interactive Course & Module Progress Tracker
 
-### 📘 Course: Python for Data Science, AI & Development
+
+###  Course: Python for Data Science, AI & Development
 - [ ] **Module 1:** Python Basics *(Variables, Strings, Mathematical Expressions)*
 - [ ] **Module 2:** Python Data Structures *(Lists, Tuples, Sets, Dictionaries)*
 - [ ] **Module 3:** Programming Fundamentals *(Loops, Functions, Exception Handling, OOP)*
 - [ ] **Module 4:** Working with Data in Python *(File I/O, Pandas, NumPy)*
 - [ ] **Module 5:** APIs & Web Scraping *(Requests, BeautifulSoup, REST APIs)*
 
-### 📙 Course: Python Project for Data Science
-- [ ] **Applied Project:** Extracting & Visualizing Stock Data *(Web Scraping & Financial Analysis)*
+
 
 ---
 
-## 📁 Repository Structure & Module Breakdown
+## Repository Structure & Module Breakdown
 
 Click any course module accordion below to inspect module goals and subfolders:
 
 <details>
-<summary><b>📂 python_basics</b></summary>
+<summary><b> python_basics</b></summary>
 <br>
 
 * **Focus:** Fundamental syntax, string sanitation, and method chaining (`.strip().lower().replace()`).
 </details>
 
 <details>
-<summary><b>📂 data_structures</b></summary>
+<summary><b> data_structures</b></summary>
 
 <br>
 
@@ -46,7 +45,7 @@ Click any course module accordion below to inspect module goals and subfolders:
 </details>
 
 <details>
-<summary><b>📂 programming_fundamentals</b></summary>
+<summary><b> programming_fundamentals</b></summary>
 
 <br>
 
@@ -54,7 +53,7 @@ Click any course module accordion below to inspect module goals and subfolders:
 </details>
 
 <details>
-<summary><b>📂 working_with_data</b></summary>
+<summary><b> working_with_data</b></summary>
 
 <br>
 
@@ -62,24 +61,15 @@ Click any course module accordion below to inspect module goals and subfolders:
 </details>
 
 <details>
-<summary><b>📂 apis_and_web_scraping</b></summary>
+<summary><b> apis_and_web_scraping</b></summary>
 
 <br>
 
-* **Focus:** Extracting web data using `BeautifulSoup` and querying live endpoints via REST APIs.
-</details>
 
-<details>
-<summary><b>📂 applied_python_project</b></summary>
-
-<br>
-
-* **Focus:** Complete end-to-end Python project building automated financial web scrapers and rendering dashboard charts using **Plotly**.
-</details>
 
 ---
 
-## 🛠️ Tech Stack & Local Setup
+##  Tech Stack & Local Setup
 
 * **Language:** Python 3.13+
 * **Environment:** Visual Studio Code (VS Code) with native Jupyter Kernel
@@ -87,8 +77,8 @@ Click any course module accordion below to inspect module goals and subfolders:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Hasnain Nazir Maan**  
-*Aspiring Data Scientist & Freelance Python Developer*  
-* 🐙 **GitHub:** [@hasnainmaan-code](https://github.com/hasnainmaan-code)
+*Aspiring Data Scientist*  
+*  **GitHub:** [@hasnainmaan-code](https://github.com/hasnainmaan-code)
